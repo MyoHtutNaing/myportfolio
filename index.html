@@ -843,6 +843,18 @@ Team Member: Adrian Musinge (Senior Thesis Student) </h3><br>
 		<div class="row"><div class="col-md-12"> <img src="rr3.png" width="100%" height="70%"/> </div></div> 
 
 			<hr>
+				<h4><b>Lab 9: Attention & Transformers for Abstractive Text Summarization </b> This project implements a sequence-to-sequence Transformer from scratch (d_model=256, n_layers=4, d_ff=1024, 38.8M parameters) for abstractive summarization on 10,000 CNN/DailyMail article–highlight pairs. Using bert-base-uncased tokenization and dynamic batch padding, the model fixes batch-first positional encoding and isolates decoder cross-attention layer normalization. Trained for 11 epochs on an RTX 3060 GPU via Slurm, the pipeline checkpoints the best validation model at Epoch 9 using ROUGE metrics, evaluates test generalization, and visualizes 8-head cross-attention alignment. </h4>
+ <div class="row"><div class="col-md-12"> <img src="lab9.png" width="100%" height="70%"/> </div></div> 
+			<hr>
+			<h4><b>Lab 10: LLM Transfer Learning & LoRA Adaptation </b> This project implements parameter-efficient fine-tuning on the Qwen/Qwen3.5-0.8B-Base model (752.7M parameters) using Low-Rank Adaptation (LoRA) across the 51,760-sample Alpaca instruction dataset. By updating only 319,488 trainable parameters (0.0424% of the model), fine-tuning completed in 2.5 minutes on an NVIDIA RTX 4070 Ti via Slurm (gpu4070ti partition), reducing training loss from 1.55 to 1.35 while improving mean token accuracy from 62.46% to 65.45%. Post-training inference comparisons evaluate instruction-following style, domain shifts, and minor repetition artifacts against the unadapted base model.   </h4>
+ <div class="row"><div class="col-md-12"> <img src="lab10.png" width="100%" height="70%"/> </div></div> 
+			<hr>
+			<h4><b>MobileNetV2 Architecture & Evaluation on CIFAR-10 This study addresses early spatial collapse when applying ImageNet-configured MobileNetV2 to 32 x 32 CIFAR-10 images, where default downsampling shrinks feature maps to 1 x 1 before pooling and caps test accuracy at 71.91%. Without increasing the 2.24M trainable parameter budget, Version 1 reduces the initial stem and stage-2 bottleneck strides from 2 to 1 to preserve a 4 x 4 final feature grid, while Version 2 further replaces internal ReLU6 activations with SELU. Trained from scratch for 30 epochs using SGD and cosine annealing, early stride preservation boosts test accuracy to 90.09% (and 88.76% with SELU), confirming that matching stride schedules to input resolution yields substantial accuracy gains on low-resolution datasets.   </h4>
+ <div class="row"><div class="col-md-12"> <img src="lab111.png" width="100%" height="70%"/> </div></div> 
+			 <div class="row"><div class="col-md-12"> <img src="lab112.png" width="100%" height="70%"/> </div></div> 
+ <div class="row"><div class="col-md-12"> <img src="lab113.png" width="100%" height="70%"/> </div></div> 
+
+			<hr>
 </div>
         <div class="modal-footer">
         
