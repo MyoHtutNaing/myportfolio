@@ -199,6 +199,21 @@ transition: width 0.3s ease;
 
 
      }
+
+	  .modal-link {
+  display: inline;             /* Keeps it on the same line as the label */
+  color: #fef08a;              /* Warm yellow for contrast on teal */
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;             /* Changes mouse to hand icon */
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.modal-link:hover {
+  color: #ffffff;
+  opacity: 0.9;
+}
+	  
      .col-sm-12{
      text-align:left;
     padding:50px;
@@ -1656,7 +1671,7 @@ Without any prior family experience of life outside our home country, adjusting 
       <b>Mobile:</b> Android (Basic)<br>
       <b>Hardware / Architecture:</b> Arduino, Logisim, CPU Emulator of TECS
       Software Suite, MakeBlock<br>
-		<b>Hardware Troubleshooting / Repair: </b> <div data-toggle="modal" data-target="#mi10">Smartphone teardown & component-level repair </div>
+		<b>Hardware Troubleshooting / Repair: </b> <div class="modal-link" data-toggle="modal" data-target="#mi10">Smartphone teardown & component-level repair </div>
     </div>
   </td>
 </tr>
