@@ -540,8 +540,14 @@ After passing the matriculation examination in 2016, I enrolled at the Universit
  <h3>Thesis Advisor : <a href="https://www.cpe.kmutt.ac.th/en/staff/naruemon-wattanapongsakorn/">Dr. Naruemon Wattanapongsakorn</a></h3>
       
 			<hr>
-<h4><b> Thesis Proposal: Financial Prediction and Classification Using Machine Learning </b> This research establishes a leak-free machine learning framework for corporate credit rating classification across 2,029 company financial records and 25 liquidity, profitability, leverage, operating, and cash-flow ratios. To address severe multi-class imbalance, extreme outliers, multicollinearity, and sector variations without data leakage, the pipeline consolidates ratings into four risk tiers and isolates winsorization, correlation filtering, robust scaling, and SMOTETomek resampling strictly within stratified 5-fold cross-validation splits alongside sector-relative feature engineering. The framework benchmarks Random Forest, XGBoost, and probability-calibrated LightGBM classifiers using multi-perspective evaluation metrics and TreeSHAP interpretability to identify key financial drivers of corporate credit risk.</h4>
-			<div class="row"><div class="col-md-12"> <img src="proposal1.png" width="100%" height="70%"/> </div></div> 
+<h4><b> Thesis Proposal: Leak-Free Multi-Class Credit Rating Classification- Sector-Relative Features & SMOTETomek </b>
+
+This research proposes a leak-free machine learning framework for corporate credit rating classification across 2,029 company financial records (2,021 usable after pruning rare AAA and D tiers), 25 liquidity, profitability, leverage, operating, and cash-flow ratios, and 12 industry sectors. To address severe multi-class imbalance, extreme outliers, multicollinearity, and sector variations without data leakage, the pipeline consolidates ratings into four risk tiers (Low, Medium, High, Highest) and isolates 1st/99th-percentile Winsorization, Pearson correlation filtering (|r| ≥ 0.85), robust median/IQR scaling, and SMOTE vs. SMOTETomek resampling strictly within stratified 5-fold cross-validation splits (80/20), alongside planned sector-relative feature engineering (five domain ratios, sector Z-scores, and one-hot encoding). In the next phase, the framework will benchmark Random Forest, XGBoost, and probability-calibrated LightGBM classifiers using multi-perspective evaluation metrics and TreeSHAP interpretability to identify key financial drivers of corporate credit risk.</h4>
+						<div class="row"><div class="col-md-12"> <img src="thesispropo1.png" width="100%" height="70%"/> </div></div> 
+			<div class="row"><div class="col-md-12"> <img src="thesispropo2.png" width="100%" height="70%"/> </div></div> 
+			<div class="row"><div class="col-md-12"> <img src="thesispropo3.png" width="100%" height="70%"/> </div></div> 
+			<div class="row"><div class="col-md-12"> <img src="thesispropo4.png" width="100%" height="70%"/> </div></div> 
+
 			<hr>
 
 
